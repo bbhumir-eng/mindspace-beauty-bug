@@ -2493,14 +2493,8 @@ function setTheme(name,announce,byHand){
   if(announce)toast(night?'Dark mode on — lanterns lit.':'Light mode on — soft daylight.');
   if(window.SW&&SW.onTheme)SW.onTheme(name,announce);
 }
-var systemDark=window.matchMedia('(prefers-color-scheme: dark)');
-setTheme(systemDark.matches?'night':'day',false,false);
-/* follow the device setting until the student picks a mode themselves */
-if(systemDark.addEventListener){
-  systemDark.addEventListener('change',function(e){
-    if(!modeChosenByHand)setTheme(e.matches?'night':'day',false,false);
-  });
-}
+/* always open in light mode, whatever the device setting is */
+setTheme('day',false,false);
 function toggleTheme(){setTheme(document.documentElement.getAttribute('data-theme')==='night'?'day':'night',true,true)}
 themeBtn.addEventListener('click',toggleTheme);
 themeSwitch.addEventListener('click',toggleTheme);
