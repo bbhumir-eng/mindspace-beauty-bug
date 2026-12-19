@@ -1,8 +1,12 @@
 Mindspace 🌿
 A calm student wellness and study-focus website, made for Beauty & The Bug (GDGoC MITAOE × CIPHER).
+
 Live links
+
 Live website: https://mindspace-beauty-bug.vercel.app/
 GitHub repository: https://github.com/bbhumir-eng/mindspace-beauty-bug
+
+
 About
 Busy exam weeks can leave students tired and distracted. Mindspace is a calm, welcoming single-page website where students can check in with their mood, tick off small healthy habits, focus with a timer and soothing study sounds, and lift their mood with tiny games — all in one soft, beautiful place.
 The page opens with a 3D floating island with a waterfall flowing down behind the MINDSPACE title. As you scroll, every box grows from small to big smoothly, so exploring the page itself feels fascinating.
